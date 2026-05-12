@@ -1,6 +1,5 @@
 import axios from 'axios'
 import { buildRequestPayload } from './paymentPayloadBuilder'
-import { generateMessageSignature } from './security'
 
 interface FormData {
   apiUrl: string
