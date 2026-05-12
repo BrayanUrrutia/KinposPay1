@@ -1,0 +1,159 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+KinPOS3DSTesting
+</name>
+</assembly>
+<members>
+<member name="P:KinPOS3DSTesting.ModelData.ResponseApiSecurity.Message_signature">
+ <summary>
+ Firma de la respuesta
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.ResponseApiSecurity.UserName">
+ <summary>
+ Usuario de Kinpos api
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.ResponsePurchaseData.Terminal_Id">
+ <summary>
+ Terminal Id del comercio
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.ResponsePurchaseData.Merchant_Id">
+ <summary>
+ Merchant Id Del comercio
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.ResponsePurchaseData.Amount">
+ <summary>
+ Monto que se proceso en la transaccion
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.ResponsePurchaseData.Taxes">
+ <summary>
+ Impusto que se procesaron en la transaccion
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.ResponsePurchaseData.Description">
+ <summary>
+ 
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.ResponsePurchaseData.Ref_1">
+ <summary>
+ Referencia generada del pago (RRN)
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.ResponsePurchaseData.Ref_2">
+ <summary>
+ Referencia generada del pago (IntRef)
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.ResponsePurchaseData.Ref_3">
+ <summary>
+ Referencia generada del pago (orderId)
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.ResponsePurchaseData.Currency_code">
+ <summary>
+ Codigo de la moneda
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.ResponsePurchaseData.Request_Date">
+ <summary>
+ Fecha en la que se respondio la transaccion
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.Tax.Name">
+ <summary>
+ Nombre del impuesto
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.Tax.Amount">
+ <summary>
+ Monto del impuesto.
+ Por defecto los dos ultimo digitos se toman como decimal Ejemplo:
+ 1000 equivale a 10.00
+ 10 equivale a 00.10
+ 20000 equivale a 20.00
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.Tax.IsIncluded">
+ <summary>
+ Indica si el monto del impuesto se suma en la pasarela
+ True si el monto del impuesto de suma en el monto del pago. False si el monto no se suma 
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.Tax.ReturnBase">
+ <summary>
+ Valor que se retona del impuesto
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.RespondeSale.ApiSecurity">
+ <summary>
+ Datos de seguridad de la aplicación
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.RespondeSale.Responsedate">
+ <summary>
+ Fecha y Hora de la respuesta representado en un string (Formato ddMMyyyyHHmmss Ejemplo 15072019170520)
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.RespondeSale.ResponseCode">
+ <summary>
+ Código de respuesta de la transacción
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.RespondeSale.ResponseMessage">
+ <summary>
+ Descripción de la respuesta recibida
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.RespondeSale.AuthorizationCode">
+ <summary>
+ Código de autorización de la transacción
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.RespondeSale.ResponseUrl">
+ <summary>
+ URL donde se va a devolver la respuesta de la transacción de KinPOS PAY
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.JsonAuthenticationCredentials.username">
+ <summary>
+ Nombre de usuario
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:KinPOS3DSTesting.ModelData.JsonAuthenticationCredentials.password">
+ <summary>
+ Contraseña
+ </summary>
+ <returns></returns>
+</member>
+</members>
+</doc>
